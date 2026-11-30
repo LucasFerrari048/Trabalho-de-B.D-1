@@ -1,4 +1,4 @@
-# Trabalho-de-B.D-1
+# Trabalho de B.D 1
 Repositório destinado ao trabalho de Banco de Dados 1. Prof. Katyeud
 
 ## O que já foi Implementado até o Momento:

@@ -1,7 +1,7 @@
 ## Trabalho de B.D 1
 Repositório destinado ao trabalho de Banco de Dados 1. Prof. Katyeud
 
-###O Que Está Sendo Feito:
+### O Que Está Sendo Feito:
  • 2.2 - Gestão acadêmica e dos cursos.
  • 2.3 - Oferta de componentes curriculares e atividades de ensino.
 
